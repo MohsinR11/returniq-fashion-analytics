@@ -1,0 +1,601 @@
+product_id,category,color,fabric,selling_price,mrp,discount_pct,brand_tier,supplier_id,photographer_id,size_type,listing_age_days,num_images,has_size_chart,is_active
+PRD0001,Ethnic Wear,Brown,Cotton,1500.0,2860.0,47.6,Mid,S006,PH03,apparel,445,5,True,True
+PRD0002,Ethnic Wear,Beige,Rayon,830.0,1030.0,19.4,Mid,S001,PH04,apparel,537,4,True,True
+PRD0003,Ethnic Wear,Black,Cotton,1550.0,3060.0,49.3,Budget,S001,PH04,apparel,610,3,True,True
+PRD0004,Ethnic Wear,Black,Chiffon,1740.0,2750.0,36.7,Mid,S006,PH01,apparel,51,2,False,True
+PRD0005,Ethnic Wear,Black,Rayon,1370.0,2260.0,39.4,Mid,S003,PH04,apparel,500,3,False,True
+PRD0006,Ethnic Wear,White,Rayon,1950.0,2760.0,29.3,Mid,S004,PH01,apparel,441,2,False,True
+PRD0007,Ethnic Wear,Olive Green,Chiffon,890.0,1310.0,32.1,Mid,S004,PH03,apparel,672,3,True,True
+PRD0008,Ethnic Wear,Purple,Silk,700.0,920.0,23.9,Mid,S008,PH05,apparel,46,3,True,False
+PRD0009,Ethnic Wear,Yellow,Silk,490.0,880.0,44.3,Budget,S002,PH01,apparel,249,5,False,False
+PRD0010,Ethnic Wear,Grey,Rayon,1800.0,2810.0,35.9,Mid,S002,PH03,apparel,24,3,False,True
+PRD0011,Ethnic Wear,Teal,Cotton,1460.0,2600.0,43.8,Mid,S008,PH05,apparel,145,4,False,True
+PRD0012,Ethnic Wear,Mustard,Cotton,1180.0,1680.0,29.8,Budget,S003,PH01,apparel,714,4,False,True
+PRD0013,Ethnic Wear,Orange,Georgette,1310.0,2480.0,47.2,Premium,S005,PH03,apparel,20,3,True,True
+PRD0014,Ethnic Wear,Navy Blue,Silk,750.0,1420.0,47.2,Premium,S006,PH04,apparel,545,4,False,True
+PRD0015,Ethnic Wear,Red,Georgette,2180.0,4220.0,48.3,Mid,S001,PH02,apparel,313,5,True,True
+PRD0016,Ethnic Wear,Olive Green,Cotton,1250.0,2500.0,50.0,Premium,S005,PH02,apparel,514,4,False,True
+PRD0017,Ethnic Wear,Yellow,Georgette,1240.0,2430.0,49.0,Budget,S001,PH05,apparel,231,5,True,True
+PRD0018,Ethnic Wear,Orange,Chiffon,1490.0,2290.0,34.9,Mid,S010,PH02,apparel,587,6,True,True
+PRD0019,Ethnic Wear,White,Chiffon,1390.0,2270.0,38.8,Premium,S003,PH05,apparel,208,5,False,False
+PRD0020,Ethnic Wear,Pink,Rayon,1290.0,2490.0,48.2,Budget,S003,PH05,apparel,326,6,True,True
+PRD0021,Ethnic Wear,Brown,Chiffon,880.0,1590.0,44.7,Premium,S003,PH01,apparel,424,4,False,False
+PRD0022,Ethnic Wear,Brown,Cotton,1390.0,2530.0,45.1,Budget,S005,PH02,apparel,110,5,False,True
+PRD0023,Ethnic Wear,Beige,Chiffon,1950.0,3270.0,40.4,Budget,S010,PH02,apparel,237,2,False,True
+PRD0024,Ethnic Wear,Yellow,Georgette,1740.0,3080.0,43.5,Budget,S010,PH04,apparel,383,4,True,True
+PRD0025,Ethnic Wear,Red,Silk,1840.0,3570.0,48.5,Premium,S007,PH01,apparel,423,5,True,True
+PRD0026,Ethnic Wear,Maroon,Georgette,1000.0,1750.0,42.9,Mid,S010,PH04,apparel,469,4,True,False
+PRD0027,Ethnic Wear,Pink,Rayon,800.0,1350.0,40.7,Budget,S006,PH04,apparel,586,4,False,True
+PRD0028,Ethnic Wear,Navy Blue,Silk,1150.0,2140.0,46.3,Mid,S008,PH04,apparel,44,4,True,False
+PRD0029,Ethnic Wear,Teal,Georgette,1220.0,2210.0,44.8,Mid,S007,PH05,apparel,51,4,True,True
+PRD0030,Ethnic Wear,Maroon,Silk,1640.0,2350.0,30.2,Budget,S003,PH04,apparel,56,4,False,True
+PRD0031,Ethnic Wear,Teal,Georgette,520.0,950.0,45.3,Budget,S002,PH02,apparel,713,4,False,True
+PRD0032,Ethnic Wear,Beige,Silk,1810.0,2300.0,21.3,Budget,S004,PH04,apparel,332,5,True,True
+PRD0033,Ethnic Wear,Maroon,Rayon,1140.0,1850.0,38.4,Mid,S006,PH01,apparel,394,4,True,True
+PRD0034,Ethnic Wear,Red,Silk,1030.0,1700.0,39.4,Mid,S003,PH03,apparel,676,5,True,False
+PRD0035,Ethnic Wear,Pink,Silk,800.0,1430.0,44.1,Budget,S005,PH03,apparel,457,2,True,True
+PRD0036,Ethnic Wear,Beige,Cotton,540.0,850.0,36.5,Budget,S005,PH01,apparel,511,4,False,True
+PRD0037,Ethnic Wear,Orange,Cotton,1530.0,2340.0,34.6,Mid,S008,PH04,apparel,82,3,False,True
+PRD0038,Ethnic Wear,Teal,Cotton,1230.0,1660.0,25.9,Mid,S004,PH01,apparel,57,2,True,True
+PRD0039,Ethnic Wear,Beige,Silk,680.0,1320.0,48.5,Mid,S005,PH03,apparel,51,3,True,True
+PRD0040,Ethnic Wear,Grey,Rayon,680.0,1240.0,45.2,Mid,S010,PH05,apparel,182,4,True,False
+PRD0041,Ethnic Wear,Olive Green,Cotton,1070.0,1990.0,46.2,Mid,S006,PH04,apparel,438,3,True,True
+PRD0042,Ethnic Wear,Mustard,Rayon,1870.0,2860.0,34.6,Premium,S006,PH05,apparel,215,2,False,True
+PRD0043,Ethnic Wear,Teal,Chiffon,1100.0,1960.0,43.9,Budget,S002,PH04,apparel,620,4,False,False
+PRD0044,Ethnic Wear,Beige,Rayon,600.0,1170.0,48.7,Mid,S010,PH03,apparel,630,5,False,True
+PRD0045,Ethnic Wear,Brown,Cotton,1100.0,1940.0,43.3,Mid,S010,PH02,apparel,199,4,False,True
+PRD0046,Ethnic Wear,White,Silk,1090.0,1670.0,34.7,Budget,S010,PH04,apparel,342,1,True,True
+PRD0047,Ethnic Wear,Purple,Cotton,199.0,290.0,31.4,Budget,S002,PH03,apparel,564,2,True,True
+PRD0048,Ethnic Wear,Beige,Chiffon,1180.0,2200.0,46.4,Mid,S010,PH01,apparel,199,6,False,True
+PRD0049,Ethnic Wear,Red,Rayon,1110.0,1470.0,24.5,Mid,S003,PH04,apparel,472,5,False,False
+PRD0050,Ethnic Wear,Brown,Rayon,1480.0,2130.0,30.5,Budget,S001,PH05,apparel,695,1,False,True
+PRD0051,Ethnic Wear,Brown,Chiffon,1940.0,3830.0,49.3,Mid,S006,PH01,apparel,288,6,False,True
+PRD0052,Ethnic Wear,Beige,Chiffon,1650.0,2230.0,26.0,Budget,S010,PH04,apparel,120,5,True,False
+PRD0053,Ethnic Wear,Pink,Chiffon,1090.0,2070.0,47.3,Budget,S002,PH04,apparel,381,3,True,True
+PRD0054,Ethnic Wear,Purple,Georgette,760.0,1470.0,48.3,Budget,S001,PH02,apparel,455,6,True,True
+PRD0055,Ethnic Wear,Maroon,Cotton,2230.0,4060.0,45.1,Mid,S009,PH03,apparel,147,5,False,True
+PRD0056,Ethnic Wear,Black,Chiffon,1220.0,1910.0,36.1,Mid,S004,PH01,apparel,535,6,False,True
+PRD0057,Ethnic Wear,Navy Blue,Chiffon,1210.0,2310.0,47.6,Mid,S006,PH04,apparel,106,1,False,True
+PRD0058,Ethnic Wear,White,Georgette,1190.0,1610.0,26.1,Budget,S006,PH02,apparel,284,5,True,True
+PRD0059,Ethnic Wear,Navy Blue,Chiffon,1280.0,2110.0,39.3,Premium,S001,PH05,apparel,105,4,True,True
+PRD0060,Ethnic Wear,Purple,Chiffon,1140.0,1590.0,28.3,Budget,S005,PH05,apparel,73,4,True,True
+PRD0061,Ethnic Wear,Brown,Silk,970.0,1460.0,33.6,Mid,S001,PH01,apparel,89,5,False,True
+PRD0062,Ethnic Wear,Grey,Rayon,980.0,1450.0,32.4,Mid,S008,PH05,apparel,341,2,False,True
+PRD0063,Ethnic Wear,Beige,Georgette,1190.0,2200.0,45.9,Mid,S003,PH01,apparel,716,3,False,True
+PRD0064,Ethnic Wear,Maroon,Chiffon,980.0,1290.0,24.0,Mid,S004,PH02,apparel,632,4,False,True
+PRD0065,Ethnic Wear,Purple,Chiffon,910.0,1450.0,37.2,Budget,S006,PH04,apparel,67,4,False,True
+PRD0066,Ethnic Wear,Olive Green,Cotton,1240.0,1610.0,23.0,Mid,S010,PH05,apparel,106,3,False,True
+PRD0067,Ethnic Wear,Teal,Rayon,1100.0,1840.0,40.2,Budget,S008,PH04,apparel,245,3,False,True
+PRD0068,Ethnic Wear,White,Chiffon,1800.0,3290.0,45.3,Mid,S010,PH04,apparel,446,4,True,True
+PRD0069,Ethnic Wear,Navy Blue,Rayon,199.0,260.0,23.5,Budget,S010,PH04,apparel,611,2,False,True
+PRD0070,Ethnic Wear,Pink,Georgette,1640.0,2110.0,22.3,Budget,S002,PH05,apparel,611,3,False,True
+PRD0071,Ethnic Wear,White,Silk,1700.0,3270.0,48.0,Budget,S003,PH05,apparel,652,5,False,True
+PRD0072,Ethnic Wear,Beige,Chiffon,370.0,500.0,26.0,Budget,S010,PH04,apparel,698,4,False,False
+PRD0073,Ethnic Wear,Brown,Rayon,1060.0,2110.0,49.8,Budget,S007,PH03,apparel,597,4,True,True
+PRD0074,Ethnic Wear,Olive Green,Chiffon,1050.0,1260.0,16.7,Budget,S009,PH01,apparel,574,2,True,True
+PRD0075,Ethnic Wear,Pink,Georgette,640.0,1090.0,41.3,Budget,S010,PH04,apparel,729,4,True,True
+PRD0076,Ethnic Wear,Black,Silk,890.0,1340.0,33.6,Budget,S004,PH05,apparel,369,3,False,True
+PRD0077,Ethnic Wear,Red,Silk,760.0,1000.0,24.0,Mid,S002,PH01,apparel,499,2,False,True
+PRD0078,Ethnic Wear,Maroon,Rayon,1900.0,3230.0,41.2,Budget,S010,PH04,apparel,466,5,True,True
+PRD0079,Ethnic Wear,Pink,Chiffon,1570.0,2610.0,39.8,Budget,S010,PH01,apparel,243,4,False,True
+PRD0080,Ethnic Wear,Red,Cotton,1710.0,3020.0,43.4,Premium,S010,PH04,apparel,116,2,False,True
+PRD0081,Ethnic Wear,Purple,Cotton,1490.0,2400.0,37.9,Mid,S005,PH04,apparel,536,3,False,False
+PRD0082,Ethnic Wear,Orange,Chiffon,750.0,1380.0,45.7,Mid,S002,PH05,apparel,320,4,True,True
+PRD0083,Ethnic Wear,Brown,Chiffon,990.0,1770.0,44.1,Premium,S008,PH05,apparel,432,3,True,True
+PRD0084,Ethnic Wear,Grey,Silk,1400.0,1970.0,28.9,Budget,S005,PH05,apparel,645,4,False,True
+PRD0085,Ethnic Wear,Grey,Cotton,710.0,1010.0,29.7,Budget,S010,PH01,apparel,85,5,True,True
+PRD0086,Ethnic Wear,Mustard,Rayon,1490.0,1800.0,17.2,Budget,S005,PH03,apparel,115,5,False,True
+PRD0087,Ethnic Wear,Black,Chiffon,1100.0,1750.0,37.1,Mid,S005,PH02,apparel,541,6,False,False
+PRD0088,Ethnic Wear,Yellow,Silk,1050.0,1890.0,44.4,Budget,S003,PH04,apparel,423,5,False,True
+PRD0089,Ethnic Wear,Beige,Georgette,1480.0,2540.0,41.7,Mid,S006,PH01,apparel,119,4,True,True
+PRD0090,Ethnic Wear,Purple,Chiffon,1380.0,2080.0,33.7,Budget,S009,PH02,apparel,723,2,False,True
+PRD0091,Ethnic Wear,Brown,Cotton,1060.0,1850.0,42.7,Budget,S008,PH04,apparel,543,2,False,True
+PRD0092,Ethnic Wear,Yellow,Chiffon,1660.0,3210.0,48.3,Mid,S007,PH05,apparel,280,5,True,True
+PRD0093,Ethnic Wear,Maroon,Silk,770.0,1400.0,45.0,Budget,S004,PH05,apparel,533,3,True,True
+PRD0094,Ethnic Wear,Navy Blue,Chiffon,1450.0,1850.0,21.6,Budget,S001,PH04,apparel,107,3,True,True
+PRD0095,Ethnic Wear,Red,Silk,1440.0,1790.0,19.6,Mid,S010,PH01,apparel,609,6,False,True
+PRD0096,Ethnic Wear,Navy Blue,Rayon,1080.0,1410.0,23.4,Budget,S002,PH05,apparel,673,5,True,True
+PRD0097,Ethnic Wear,Black,Chiffon,1330.0,2090.0,36.4,Mid,S005,PH03,apparel,78,5,False,True
+PRD0098,Ethnic Wear,Purple,Cotton,700.0,930.0,24.7,Budget,S006,PH03,apparel,76,4,True,True
+PRD0099,Ethnic Wear,Yellow,Silk,1570.0,2440.0,35.7,Mid,S005,PH02,apparel,504,4,True,False
+PRD0100,Ethnic Wear,Black,Georgette,1130.0,1550.0,27.1,Budget,S009,PH04,apparel,659,5,True,True
+PRD0101,Ethnic Wear,Beige,Cotton,990.0,1200.0,17.5,Budget,S005,PH04,apparel,510,6,False,True
+PRD0102,Ethnic Wear,Grey,Georgette,1620.0,2690.0,39.8,Mid,S006,PH04,apparel,528,4,False,True
+PRD0103,Ethnic Wear,Purple,Georgette,920.0,1270.0,27.6,Premium,S002,PH05,apparel,394,2,False,False
+PRD0104,Ethnic Wear,Olive Green,Rayon,640.0,800.0,20.0,Mid,S005,PH04,apparel,663,5,True,True
+PRD0105,Ethnic Wear,Purple,Silk,580.0,780.0,25.6,Budget,S005,PH02,apparel,41,3,True,False
+PRD0106,Ethnic Wear,Grey,Silk,1440.0,1830.0,21.3,Mid,S006,PH04,apparel,648,2,True,True
+PRD0107,Ethnic Wear,Beige,Georgette,690.0,1040.0,33.7,Mid,S004,PH04,apparel,554,4,False,True
+PRD0108,Ethnic Wear,Red,Silk,1900.0,2370.0,19.8,Mid,S001,PH03,apparel,44,5,False,True
+PRD0109,Ethnic Wear,Orange,Cotton,370.0,660.0,43.9,Budget,S009,PH02,apparel,239,5,False,False
+PRD0110,Ethnic Wear,Brown,Silk,1880.0,2620.0,28.2,Mid,S010,PH01,apparel,665,4,False,True
+PRD0111,Ethnic Wear,Navy Blue,Cotton,1280.0,1710.0,25.1,Mid,S008,PH05,apparel,606,2,False,True
+PRD0112,Ethnic Wear,Navy Blue,Cotton,1160.0,1710.0,32.2,Budget,S004,PH04,apparel,695,6,False,True
+PRD0113,Ethnic Wear,Yellow,Chiffon,980.0,1640.0,40.2,Mid,S004,PH01,apparel,344,2,False,True
+PRD0114,Ethnic Wear,Teal,Cotton,1360.0,1900.0,28.4,Budget,S003,PH04,apparel,596,5,False,True
+PRD0115,Ethnic Wear,Black,Cotton,1180.0,1490.0,20.8,Budget,S001,PH04,apparel,8,5,False,True
+PRD0116,Ethnic Wear,Grey,Georgette,1640.0,2240.0,26.8,Mid,S008,PH02,apparel,656,4,False,True
+PRD0117,Ethnic Wear,Red,Chiffon,1250.0,2220.0,43.7,Budget,S010,PH02,apparel,627,3,True,False
+PRD0118,Ethnic Wear,Navy Blue,Georgette,1260.0,2140.0,41.1,Budget,S009,PH01,apparel,553,5,False,True
+PRD0119,Ethnic Wear,White,Silk,1050.0,1840.0,42.9,Mid,S002,PH02,apparel,486,5,True,True
+PRD0120,Ethnic Wear,Mustard,Georgette,1180.0,1650.0,28.5,Premium,S004,PH04,apparel,632,1,False,True
+PRD0121,Sarees,Black,Cotton,3170.0,5030.0,37.0,Budget,S003,PH01,apparel,119,5,False,True
+PRD0122,Sarees,White,Cotton,750.0,1370.0,45.3,Budget,S006,PH02,apparel,334,5,False,True
+PRD0123,Sarees,White,Cotton,1180.0,1970.0,40.1,Budget,S002,PH04,apparel,56,3,False,False
+PRD0124,Sarees,Olive Green,Chiffon,3690.0,6550.0,43.7,Mid,S003,PH04,apparel,648,3,True,True
+PRD0125,Sarees,Red,Cotton,3010.0,3880.0,22.4,Budget,S005,PH02,apparel,477,5,True,True
+PRD0126,Sarees,Black,Silk,2580.0,4290.0,39.9,Premium,S010,PH02,apparel,567,4,False,False
+PRD0127,Sarees,White,Georgette,2820.0,5270.0,46.5,Budget,S010,PH04,apparel,286,5,True,True
+PRD0128,Sarees,Beige,Georgette,3220.0,6300.0,48.9,Mid,S004,PH05,apparel,588,6,True,False
+PRD0129,Sarees,Purple,Silk,2150.0,3310.0,35.0,Mid,S009,PH01,apparel,404,4,True,True
+PRD0130,Sarees,Red,Silk,1870.0,2440.0,23.4,Budget,S007,PH02,apparel,303,1,False,True
+PRD0131,Sarees,Maroon,Cotton,3040.0,3710.0,18.1,Mid,S010,PH05,apparel,466,5,False,True
+PRD0132,Sarees,Olive Green,Chiffon,1630.0,3080.0,47.1,Mid,S008,PH01,apparel,73,4,True,True
+PRD0133,Sarees,Grey,Silk,3290.0,5460.0,39.7,Premium,S010,PH05,apparel,213,4,True,True
+PRD0134,Sarees,Teal,Silk,760.0,980.0,22.4,Mid,S006,PH01,apparel,375,4,True,True
+PRD0135,Sarees,Navy Blue,Silk,4030.0,5280.0,23.7,Mid,S009,PH02,apparel,343,4,False,True
+PRD0136,Sarees,Yellow,Georgette,3370.0,4910.0,31.4,Budget,S004,PH02,apparel,274,3,True,True
+PRD0137,Sarees,Maroon,Banarasi,3110.0,5800.0,46.4,Budget,S009,PH05,apparel,482,5,False,True
+PRD0138,Sarees,Orange,Georgette,3980.0,7620.0,47.8,Premium,S002,PH02,apparel,469,5,True,True
+PRD0139,Sarees,Navy Blue,Cotton,4800.0,6190.0,22.5,Budget,S003,PH03,apparel,152,4,False,True
+PRD0140,Sarees,Orange,Silk,4020.0,6350.0,36.7,Premium,S009,PH02,apparel,431,3,True,True
+PRD0141,Sarees,White,Chiffon,590.0,900.0,34.4,Mid,S009,PH03,apparel,352,4,False,True
+PRD0142,Sarees,Teal,Chiffon,1260.0,1820.0,30.8,Mid,S008,PH04,apparel,136,3,True,False
+PRD0143,Sarees,Mustard,Banarasi,2050.0,3040.0,32.6,Budget,S001,PH02,apparel,467,6,False,False
+PRD0144,Sarees,Black,Banarasi,2830.0,3930.0,28.0,Budget,S003,PH02,apparel,43,2,True,False
+PRD0145,Sarees,Teal,Banarasi,3420.0,6780.0,49.6,Budget,S001,PH03,apparel,152,6,False,True
+PRD0146,Sarees,Red,Cotton,1930.0,3500.0,44.9,Premium,S007,PH04,apparel,470,1,False,False
+PRD0147,Sarees,Olive Green,Banarasi,3020.0,5790.0,47.8,Budget,S005,PH04,apparel,588,5,False,True
+PRD0148,Sarees,Navy Blue,Silk,1890.0,2480.0,23.8,Mid,S008,PH01,apparel,565,4,False,True
+PRD0149,Sarees,Navy Blue,Cotton,2070.0,3490.0,40.7,Budget,S006,PH01,apparel,200,5,False,True
+PRD0150,Sarees,Navy Blue,Georgette,1110.0,1930.0,42.5,Mid,S009,PH04,apparel,90,3,True,False
+PRD0151,Sarees,Red,Chiffon,1690.0,2230.0,24.2,Budget,S006,PH04,apparel,438,1,True,True
+PRD0152,Sarees,Maroon,Georgette,1180.0,1620.0,27.2,Mid,S009,PH01,apparel,455,5,True,True
+PRD0153,Sarees,Brown,Cotton,1630.0,2140.0,23.8,Premium,S007,PH04,apparel,602,3,False,True
+PRD0154,Sarees,Olive Green,Chiffon,4060.0,7330.0,44.6,Mid,S002,PH05,apparel,91,4,False,True
+PRD0155,Sarees,Purple,Georgette,1660.0,2240.0,25.9,Mid,S003,PH02,apparel,391,1,False,True
+PRD0156,Sarees,Mustard,Silk,5960.0,10680.0,44.2,Mid,S008,PH05,apparel,230,3,True,True
+PRD0157,Sarees,Orange,Georgette,3390.0,5840.0,42.0,Budget,S008,PH01,apparel,295,6,False,True
+PRD0158,Sarees,Purple,Chiffon,3020.0,6030.0,49.9,Premium,S005,PH04,apparel,69,4,False,True
+PRD0159,Sarees,Orange,Chiffon,1770.0,2650.0,33.2,Budget,S008,PH01,apparel,590,3,True,True
+PRD0160,Sarees,Brown,Chiffon,3640.0,4840.0,24.8,Mid,S003,PH03,apparel,280,1,True,True
+PRD0161,Sarees,Navy Blue,Banarasi,2110.0,3830.0,44.9,Premium,S009,PH02,apparel,188,5,False,True
+PRD0162,Sarees,Yellow,Banarasi,2950.0,5160.0,42.8,Budget,S005,PH03,apparel,705,4,False,True
+PRD0163,Sarees,Teal,Cotton,5870.0,10700.0,45.1,Budget,S005,PH03,apparel,422,2,True,True
+PRD0164,Sarees,White,Banarasi,2680.0,4690.0,42.9,Mid,S009,PH05,apparel,539,5,False,True
+PRD0165,Sarees,Brown,Chiffon,4180.0,7750.0,46.1,Mid,S002,PH01,apparel,18,5,True,True
+PRD0166,Sarees,Beige,Silk,1960.0,2620.0,25.2,Budget,S009,PH03,apparel,312,3,False,True
+PRD0167,Sarees,White,Silk,2760.0,3780.0,27.0,Mid,S005,PH02,apparel,81,2,False,True
+PRD0168,Sarees,Red,Silk,4920.0,6030.0,18.4,Budget,S004,PH01,apparel,676,4,False,True
+PRD0169,Sarees,Mustard,Cotton,2050.0,3740.0,45.2,Budget,S001,PH01,apparel,617,3,True,True
+PRD0170,Sarees,Yellow,Banarasi,4970.0,7350.0,32.4,Budget,S005,PH05,apparel,165,3,False,False
+PRD0171,Sarees,Beige,Cotton,3650.0,5010.0,27.1,Premium,S001,PH05,apparel,197,6,False,False
+PRD0172,Sarees,Navy Blue,Banarasi,2130.0,4010.0,46.9,Budget,S004,PH05,apparel,487,3,False,True
+PRD0173,Sarees,Yellow,Silk,3560.0,5480.0,35.0,Mid,S006,PH04,apparel,527,5,True,True
+PRD0174,Sarees,Teal,Silk,3970.0,7180.0,44.7,Budget,S003,PH04,apparel,722,2,False,True
+PRD0175,Sarees,Maroon,Georgette,3550.0,6210.0,42.8,Budget,S010,PH03,apparel,455,3,False,True
+PRD0176,Sarees,Navy Blue,Silk,920.0,1240.0,25.8,Mid,S008,PH03,apparel,691,4,False,True
+PRD0177,Sarees,Navy Blue,Cotton,1930.0,2930.0,34.1,Budget,S003,PH04,apparel,605,2,False,False
+PRD0178,Sarees,Beige,Chiffon,2500.0,3470.0,28.0,Mid,S007,PH01,apparel,435,5,False,True
+PRD0179,Sarees,Purple,Georgette,2710.0,4280.0,36.7,Mid,S007,PH03,apparel,618,4,True,False
+PRD0180,Sarees,Navy Blue,Silk,3540.0,5660.0,37.5,Budget,S005,PH04,apparel,644,2,True,False
+PRD0181,Sarees,Orange,Chiffon,3010.0,4530.0,33.6,Budget,S001,PH02,apparel,696,4,True,True
+PRD0182,Sarees,Purple,Georgette,1200.0,2200.0,45.5,Budget,S009,PH04,apparel,207,4,True,True
+PRD0183,Sarees,Yellow,Silk,3260.0,3960.0,17.7,Budget,S009,PH05,apparel,33,4,True,False
+PRD0184,Sarees,Maroon,Chiffon,3530.0,4740.0,25.5,Mid,S001,PH01,apparel,676,5,True,False
+PRD0185,Sarees,Mustard,Banarasi,3470.0,6280.0,44.7,Mid,S007,PH04,apparel,583,5,False,True
+PRD0186,Sarees,Yellow,Georgette,4100.0,5100.0,19.6,Premium,S003,PH05,apparel,270,4,True,True
+PRD0187,Sarees,Olive Green,Chiffon,3800.0,6360.0,40.3,Mid,S001,PH01,apparel,132,5,False,True
+PRD0188,Sarees,Orange,Georgette,3350.0,4280.0,21.7,Budget,S006,PH04,apparel,354,4,False,False
+PRD0189,Sarees,Orange,Chiffon,2720.0,3450.0,21.2,Mid,S005,PH05,apparel,705,2,True,True
+PRD0190,Sarees,Red,Georgette,810.0,1340.0,39.6,Budget,S008,PH04,apparel,432,4,False,True
+PRD0191,Sarees,Pink,Cotton,3320.0,4240.0,21.7,Mid,S006,PH05,apparel,501,3,False,True
+PRD0192,Sarees,Olive Green,Silk,3050.0,4390.0,30.5,Budget,S003,PH05,apparel,447,5,False,True
+PRD0193,Sarees,Red,Silk,3130.0,4760.0,34.2,Mid,S005,PH05,apparel,232,5,False,True
+PRD0194,Sarees,Mustard,Chiffon,1270.0,2340.0,45.7,Budget,S002,PH05,apparel,487,5,False,True
+PRD0195,Sarees,Purple,Georgette,1500.0,2600.0,42.3,Mid,S005,PH04,apparel,321,3,False,True
+PRD0196,Sarees,Teal,Banarasi,4060.0,6910.0,41.2,Mid,S003,PH01,apparel,529,4,False,False
+PRD0197,Sarees,Maroon,Silk,2750.0,5080.0,45.9,Budget,S005,PH05,apparel,445,4,True,False
+PRD0198,Sarees,Black,Georgette,3620.0,5530.0,34.5,Budget,S005,PH04,apparel,66,3,True,True
+PRD0199,Sarees,Orange,Silk,2830.0,4310.0,34.3,Mid,S010,PH02,apparel,117,3,False,True
+PRD0200,Sarees,Teal,Chiffon,2840.0,4880.0,41.8,Mid,S007,PH04,apparel,38,2,True,True
+PRD0201,Sarees,Orange,Georgette,3930.0,6740.0,41.7,Premium,S009,PH02,apparel,44,5,True,False
+PRD0202,Sarees,Olive Green,Silk,2180.0,4130.0,47.2,Mid,S010,PH03,apparel,417,4,False,False
+PRD0203,Sarees,White,Banarasi,2920.0,5220.0,44.1,Budget,S002,PH05,apparel,124,6,False,True
+PRD0204,Sarees,Brown,Banarasi,2250.0,3780.0,40.5,Mid,S002,PH02,apparel,321,5,False,True
+PRD0205,Sarees,Brown,Chiffon,2280.0,3000.0,24.0,Mid,S007,PH02,apparel,180,4,True,True
+PRD0206,Sarees,Maroon,Georgette,2430.0,4280.0,43.2,Budget,S009,PH03,apparel,116,4,True,True
+PRD0207,Sarees,Purple,Silk,3070.0,4850.0,36.7,Budget,S003,PH03,apparel,377,4,False,True
+PRD0208,Sarees,Grey,Chiffon,2230.0,3130.0,28.8,Mid,S001,PH02,apparel,394,6,False,True
+PRD0209,Sarees,White,Chiffon,4310.0,5200.0,17.1,Mid,S008,PH04,apparel,403,3,False,False
+PRD0210,Sarees,Mustard,Georgette,1730.0,3340.0,48.2,Budget,S004,PH02,apparel,647,5,True,True
+PRD0211,Sarees,Purple,Silk,2580.0,4620.0,44.2,Mid,S008,PH04,apparel,341,5,False,True
+PRD0212,Sarees,Olive Green,Georgette,2270.0,4050.0,44.0,Mid,S007,PH05,apparel,561,5,False,True
+PRD0213,Sarees,Black,Chiffon,4540.0,5460.0,16.8,Budget,S008,PH02,apparel,205,4,True,True
+PRD0214,Sarees,Grey,Cotton,3040.0,5320.0,42.9,Mid,S003,PH05,apparel,328,3,False,True
+PRD0215,Sarees,Purple,Georgette,4040.0,5120.0,21.1,Budget,S005,PH02,apparel,377,6,False,True
+PRD0216,Sarees,Red,Cotton,1020.0,1740.0,41.4,Budget,S009,PH05,apparel,92,3,False,False
+PRD0217,Sarees,Beige,Cotton,3120.0,4390.0,28.9,Mid,S007,PH05,apparel,92,6,True,False
+PRD0218,Sarees,Pink,Chiffon,3870.0,5010.0,22.8,Budget,S008,PH04,apparel,209,3,False,True
+PRD0219,Sarees,Yellow,Cotton,2900.0,3980.0,27.1,Budget,S004,PH05,apparel,290,4,False,True
+PRD0220,Sarees,Mustard,Georgette,4080.0,6910.0,41.0,Premium,S005,PH02,apparel,255,2,False,True
+PRD0221,Western Wear,Grey,Viscose,740.0,1310.0,43.5,Budget,S007,PH02,apparel,726,3,True,True
+PRD0222,Western Wear,Olive Green,Viscose,1320.0,2540.0,48.0,Budget,S004,PH04,apparel,621,5,False,False
+PRD0223,Western Wear,Teal,Polyester,1590.0,2290.0,30.6,Mid,S010,PH04,apparel,405,6,True,True
+PRD0224,Western Wear,Mustard,Polyester,790.0,1260.0,37.3,Mid,S003,PH05,apparel,348,2,False,False
+PRD0225,Western Wear,Mustard,Rayon,770.0,950.0,18.9,Budget,S002,PH03,apparel,131,5,False,True
+PRD0226,Western Wear,Brown,Linen,1340.0,2500.0,46.4,Premium,S005,PH05,apparel,271,5,True,True
+PRD0227,Western Wear,Purple,Linen,1370.0,2580.0,46.9,Budget,S003,PH05,apparel,674,2,True,True
+PRD0228,Western Wear,Red,Linen,740.0,980.0,24.5,Mid,S008,PH03,apparel,479,1,True,True
+PRD0229,Western Wear,Maroon,Cotton,770.0,990.0,22.2,Mid,S008,PH04,apparel,152,3,True,True
+PRD0230,Western Wear,Grey,Viscose,820.0,1350.0,39.3,Mid,S009,PH03,apparel,680,6,True,True
+PRD0231,Western Wear,Black,Rayon,500.0,700.0,28.6,Mid,S007,PH01,apparel,511,1,True,True
+PRD0232,Western Wear,Pink,Polyester,620.0,1200.0,48.3,Mid,S006,PH05,apparel,109,1,True,True
+PRD0233,Western Wear,Maroon,Cotton,600.0,1010.0,40.6,Budget,S008,PH03,apparel,6,5,False,True
+PRD0234,Western Wear,Grey,Rayon,670.0,920.0,27.2,Budget,S010,PH02,apparel,50,3,True,True
+PRD0235,Western Wear,Beige,Linen,890.0,1350.0,34.1,Budget,S007,PH01,apparel,183,2,False,True
+PRD0236,Western Wear,Purple,Rayon,970.0,1670.0,41.9,Mid,S007,PH03,apparel,670,4,True,True
+PRD0237,Western Wear,Mustard,Viscose,1370.0,2040.0,32.8,Budget,S010,PH02,apparel,99,3,True,True
+PRD0238,Western Wear,Mustard,Viscose,600.0,920.0,34.8,Budget,S010,PH05,apparel,433,3,True,True
+PRD0239,Western Wear,Teal,Polyester,1200.0,2090.0,42.6,Mid,S006,PH04,apparel,664,6,True,True
+PRD0240,Western Wear,Navy Blue,Polyester,840.0,1300.0,35.4,Budget,S005,PH04,apparel,490,5,True,True
+PRD0241,Western Wear,Pink,Viscose,890.0,1100.0,19.1,Budget,S005,PH05,apparel,79,2,True,False
+PRD0242,Western Wear,Orange,Viscose,1100.0,1630.0,32.5,Mid,S010,PH03,apparel,600,1,False,True
+PRD0243,Western Wear,Purple,Rayon,560.0,690.0,18.8,Mid,S003,PH04,apparel,427,3,False,False
+PRD0244,Western Wear,Maroon,Cotton,1010.0,1490.0,32.2,Premium,S010,PH03,apparel,192,5,True,True
+PRD0245,Western Wear,Navy Blue,Polyester,950.0,1150.0,17.4,Mid,S007,PH05,apparel,405,5,True,True
+PRD0246,Western Wear,Orange,Linen,1050.0,1510.0,30.5,Budget,S010,PH04,apparel,632,5,True,True
+PRD0247,Western Wear,White,Polyester,990.0,1740.0,43.1,Budget,S002,PH01,apparel,193,4,True,False
+PRD0248,Western Wear,Yellow,Linen,1640.0,2080.0,21.2,Budget,S009,PH02,apparel,475,1,True,True
+PRD0249,Western Wear,Grey,Polyester,710.0,1120.0,36.6,Budget,S008,PH04,apparel,461,3,False,True
+PRD0250,Western Wear,Olive Green,Linen,740.0,1260.0,41.3,Mid,S001,PH01,apparel,443,5,True,False
+PRD0251,Western Wear,Mustard,Viscose,710.0,1080.0,34.3,Premium,S001,PH04,apparel,526,6,False,True
+PRD0252,Western Wear,White,Cotton,730.0,890.0,18.0,Premium,S001,PH05,apparel,591,3,True,True
+PRD0253,Western Wear,Navy Blue,Linen,710.0,1390.0,48.9,Budget,S008,PH05,apparel,356,1,True,True
+PRD0254,Western Wear,Olive Green,Rayon,1260.0,2020.0,37.6,Mid,S008,PH02,apparel,602,6,False,False
+PRD0255,Western Wear,Maroon,Rayon,1330.0,2370.0,43.9,Mid,S003,PH03,apparel,400,5,False,False
+PRD0256,Western Wear,Beige,Polyester,730.0,1280.0,43.0,Mid,S004,PH03,apparel,89,3,True,True
+PRD0257,Western Wear,Purple,Cotton,650.0,940.0,30.9,Mid,S007,PH04,apparel,215,4,True,True
+PRD0258,Western Wear,Black,Viscose,1040.0,1920.0,45.8,Mid,S009,PH01,apparel,346,3,True,True
+PRD0259,Western Wear,Olive Green,Polyester,730.0,1330.0,45.1,Mid,S006,PH01,apparel,571,5,False,True
+PRD0260,Western Wear,Navy Blue,Viscose,1090.0,2000.0,45.5,Budget,S001,PH04,apparel,114,4,False,False
+PRD0261,Western Wear,Teal,Polyester,960.0,1230.0,22.0,Budget,S001,PH05,apparel,646,6,True,True
+PRD0262,Western Wear,Maroon,Rayon,450.0,800.0,43.8,Mid,S009,PH04,apparel,102,3,True,True
+PRD0263,Western Wear,Maroon,Viscose,1360.0,1900.0,28.4,Mid,S007,PH01,apparel,486,3,True,True
+PRD0264,Western Wear,Pink,Polyester,1440.0,1900.0,24.2,Premium,S006,PH02,apparel,543,2,True,True
+PRD0265,Western Wear,Brown,Linen,720.0,1320.0,45.5,Mid,S008,PH05,apparel,371,2,True,False
+PRD0266,Western Wear,Navy Blue,Linen,780.0,1130.0,31.0,Mid,S002,PH03,apparel,169,5,True,True
+PRD0267,Western Wear,Brown,Rayon,990.0,1960.0,49.5,Mid,S010,PH01,apparel,677,4,False,False
+PRD0268,Western Wear,Yellow,Viscose,1000.0,1930.0,48.2,Mid,S005,PH03,apparel,9,4,True,True
+PRD0269,Western Wear,Orange,Rayon,1100.0,1870.0,41.2,Mid,S004,PH05,apparel,634,5,False,True
+PRD0270,Western Wear,White,Polyester,1500.0,1840.0,18.5,Budget,S005,PH01,apparel,343,4,True,True
+PRD0271,Western Wear,Teal,Cotton,850.0,1370.0,38.0,Budget,S009,PH03,apparel,651,5,True,True
+PRD0272,Western Wear,Yellow,Rayon,660.0,1310.0,49.6,Budget,S005,PH04,apparel,114,3,True,True
+PRD0273,Western Wear,Purple,Polyester,490.0,700.0,30.0,Mid,S002,PH04,apparel,6,5,False,True
+PRD0274,Western Wear,Brown,Viscose,680.0,940.0,27.7,Mid,S009,PH05,apparel,307,5,False,True
+PRD0275,Western Wear,White,Rayon,890.0,1440.0,38.2,Mid,S002,PH03,apparel,198,4,True,True
+PRD0276,Western Wear,Pink,Linen,1440.0,1800.0,20.0,Mid,S002,PH01,apparel,134,2,True,True
+PRD0277,Western Wear,Teal,Linen,740.0,1400.0,47.1,Premium,S009,PH04,apparel,599,6,True,True
+PRD0278,Western Wear,Grey,Linen,970.0,1280.0,24.2,Premium,S007,PH02,apparel,131,2,False,True
+PRD0279,Western Wear,Navy Blue,Rayon,900.0,1420.0,36.6,Premium,S004,PH04,apparel,161,6,True,False
+PRD0280,Western Wear,Navy Blue,Cotton,1260.0,2090.0,39.7,Budget,S002,PH03,apparel,42,4,False,True
+PRD0281,Western Wear,Maroon,Rayon,1660.0,2180.0,23.9,Mid,S001,PH02,apparel,604,5,True,True
+PRD0282,Western Wear,Maroon,Linen,740.0,1210.0,38.8,Mid,S001,PH01,apparel,70,4,True,False
+PRD0283,Western Wear,Olive Green,Polyester,750.0,1400.0,46.4,Mid,S007,PH04,apparel,621,4,True,True
+PRD0284,Western Wear,Maroon,Linen,1210.0,1540.0,21.4,Budget,S003,PH03,apparel,640,4,False,True
+PRD0285,Western Wear,Red,Viscose,1100.0,1890.0,41.8,Budget,S008,PH03,apparel,170,4,False,True
+PRD0286,Western Wear,Orange,Cotton,1450.0,1840.0,21.2,Mid,S002,PH05,apparel,634,6,True,True
+PRD0287,Western Wear,Teal,Cotton,1080.0,1860.0,41.9,Mid,S001,PH01,apparel,545,3,True,True
+PRD0288,Western Wear,Yellow,Linen,790.0,1000.0,21.0,Premium,S010,PH04,apparel,547,4,True,True
+PRD0289,Western Wear,Olive Green,Rayon,1080.0,1650.0,34.5,Mid,S007,PH02,apparel,541,2,False,True
+PRD0290,Western Wear,Mustard,Linen,1230.0,1730.0,28.9,Premium,S003,PH02,apparel,92,5,True,True
+PRD0291,Western Wear,Black,Linen,1150.0,1650.0,30.3,Premium,S001,PH01,apparel,102,5,True,True
+PRD0292,Western Wear,Brown,Linen,1050.0,1430.0,26.6,Premium,S002,PH01,apparel,612,4,True,True
+PRD0293,Western Wear,Mustard,Cotton,1220.0,1920.0,36.5,Premium,S001,PH03,apparel,417,4,True,True
+PRD0294,Western Wear,Mustard,Polyester,1250.0,2180.0,42.7,Budget,S009,PH05,apparel,253,3,True,True
+PRD0295,Western Wear,Orange,Polyester,1310.0,2390.0,45.2,Mid,S009,PH02,apparel,146,5,True,True
+PRD0296,Western Wear,Brown,Viscose,1090.0,1340.0,18.7,Budget,S009,PH04,apparel,476,3,False,False
+PRD0297,Western Wear,Brown,Rayon,850.0,1430.0,40.6,Mid,S008,PH03,apparel,697,5,True,True
+PRD0298,Western Wear,Mustard,Cotton,940.0,1680.0,44.0,Budget,S001,PH02,apparel,577,4,True,True
+PRD0299,Western Wear,Teal,Rayon,1260.0,1720.0,26.7,Mid,S005,PH04,apparel,517,5,False,False
+PRD0300,Western Wear,Purple,Linen,650.0,910.0,28.6,Premium,S008,PH03,apparel,330,6,True,True
+PRD0301,Western Wear,Black,Linen,1010.0,1600.0,36.9,Mid,S001,PH05,apparel,10,4,True,True
+PRD0302,Western Wear,Pink,Viscose,780.0,1430.0,45.5,Mid,S009,PH01,apparel,665,1,False,True
+PRD0303,Western Wear,Orange,Rayon,910.0,1800.0,49.4,Mid,S002,PH03,apparel,386,4,False,True
+PRD0304,Western Wear,Red,Polyester,1280.0,1920.0,33.3,Mid,S002,PH04,apparel,198,5,False,True
+PRD0305,Western Wear,Grey,Polyester,960.0,1220.0,21.3,Budget,S006,PH02,apparel,629,3,True,True
+PRD0306,Western Wear,Mustard,Linen,910.0,1240.0,26.6,Mid,S008,PH05,apparel,201,2,True,False
+PRD0307,Western Wear,Black,Viscose,490.0,850.0,42.4,Budget,S009,PH02,apparel,580,4,True,True
+PRD0308,Western Wear,Navy Blue,Rayon,1120.0,2180.0,48.6,Premium,S003,PH03,apparel,234,3,True,False
+PRD0309,Western Wear,Grey,Cotton,1090.0,1530.0,28.8,Premium,S009,PH05,apparel,574,6,True,False
+PRD0310,Western Wear,Red,Viscose,1550.0,2910.0,46.7,Mid,S006,PH04,apparel,417,4,True,True
+PRD0311,Denim,Brown,Stretch Denim,1280.0,1820.0,29.7,Budget,S004,PH01,apparel,431,1,True,True
+PRD0312,Denim,Beige,Denim,1490.0,2950.0,49.5,Budget,S001,PH02,apparel,434,3,True,False
+PRD0313,Denim,Orange,Raw Denim,1500.0,2380.0,37.0,Budget,S002,PH01,apparel,25,6,False,True
+PRD0314,Denim,Maroon,Denim,2030.0,3790.0,46.4,Mid,S004,PH03,apparel,342,6,False,True
+PRD0315,Denim,Purple,Denim,1360.0,2260.0,39.8,Mid,S002,PH04,apparel,88,4,False,False
+PRD0316,Denim,Purple,Raw Denim,1510.0,2920.0,48.3,Mid,S003,PH01,apparel,453,4,True,True
+PRD0317,Denim,Teal,Stretch Denim,1640.0,3080.0,46.8,Mid,S001,PH03,apparel,412,3,True,True
+PRD0318,Denim,Red,Raw Denim,1470.0,2310.0,36.4,Mid,S008,PH04,apparel,439,2,True,False
+PRD0319,Denim,Red,Denim,1220.0,1780.0,31.5,Mid,S008,PH05,apparel,198,4,True,True
+PRD0320,Denim,White,Stretch Denim,1480.0,2530.0,41.5,Budget,S010,PH02,apparel,263,5,True,True
+PRD0321,Denim,Purple,Raw Denim,1830.0,2380.0,23.1,Premium,S001,PH01,apparel,599,5,True,True
+PRD0322,Denim,Purple,Stretch Denim,990.0,1560.0,36.5,Mid,S003,PH02,apparel,618,6,True,True
+PRD0323,Denim,Black,Stretch Denim,1450.0,2330.0,37.8,Mid,S001,PH02,apparel,573,3,False,False
+PRD0324,Denim,White,Stretch Denim,1120.0,1510.0,25.8,Mid,S002,PH03,apparel,488,4,True,True
+PRD0325,Denim,Olive Green,Denim,1880.0,2890.0,34.9,Mid,S010,PH03,apparel,167,4,False,True
+PRD0326,Denim,Grey,Stretch Denim,790.0,1340.0,41.0,Mid,S004,PH04,apparel,245,5,True,True
+PRD0327,Denim,Yellow,Denim,1180.0,1430.0,17.5,Mid,S001,PH03,apparel,367,2,True,True
+PRD0328,Denim,Brown,Denim,1550.0,3070.0,49.5,Budget,S006,PH01,apparel,204,3,True,True
+PRD0329,Denim,Yellow,Stretch Denim,2030.0,2730.0,25.6,Mid,S009,PH02,apparel,23,6,True,True
+PRD0330,Denim,Pink,Stretch Denim,1370.0,2670.0,48.7,Premium,S002,PH03,apparel,313,5,True,True
+PRD0331,Denim,Purple,Denim,1180.0,2250.0,47.6,Budget,S010,PH04,apparel,67,5,True,True
+PRD0332,Denim,Olive Green,Denim,2150.0,3320.0,35.2,Premium,S006,PH05,apparel,652,5,True,True
+PRD0333,Denim,Mustard,Denim,820.0,1150.0,28.7,Premium,S003,PH03,apparel,645,5,False,True
+PRD0334,Denim,White,Raw Denim,520.0,950.0,45.3,Mid,S002,PH04,apparel,630,4,False,True
+PRD0335,Denim,Olive Green,Raw Denim,1580.0,2480.0,36.3,Mid,S008,PH05,apparel,330,5,False,True
+PRD0336,Denim,Mustard,Denim,1200.0,2050.0,41.5,Premium,S010,PH04,apparel,598,3,True,True
+PRD0337,Denim,Pink,Stretch Denim,990.0,1520.0,34.9,Mid,S004,PH03,apparel,387,3,True,True
+PRD0338,Denim,Mustard,Raw Denim,1680.0,2490.0,32.5,Mid,S008,PH05,apparel,598,4,True,True
+PRD0339,Denim,Pink,Stretch Denim,1500.0,2180.0,31.2,Budget,S006,PH04,apparel,392,3,True,True
+PRD0340,Denim,Navy Blue,Stretch Denim,1170.0,1880.0,37.8,Budget,S005,PH05,apparel,660,6,True,True
+PRD0341,Denim,Red,Stretch Denim,890.0,1310.0,32.1,Mid,S009,PH02,apparel,692,5,False,True
+PRD0342,Denim,White,Denim,1750.0,3500.0,50.0,Budget,S010,PH02,apparel,557,5,True,False
+PRD0343,Denim,Pink,Raw Denim,1660.0,3000.0,44.7,Premium,S007,PH05,apparel,13,6,False,True
+PRD0344,Denim,White,Raw Denim,1360.0,2150.0,36.7,Mid,S004,PH02,apparel,529,5,False,True
+PRD0345,Denim,Purple,Raw Denim,2140.0,4020.0,46.8,Premium,S002,PH03,apparel,440,4,True,True
+PRD0346,Denim,Red,Raw Denim,970.0,1610.0,39.8,Mid,S006,PH02,apparel,132,1,False,True
+PRD0347,Denim,Olive Green,Raw Denim,790.0,1220.0,35.2,Budget,S004,PH04,apparel,414,4,True,True
+PRD0348,Denim,Purple,Raw Denim,1120.0,1480.0,24.3,Budget,S001,PH02,apparel,339,6,True,True
+PRD0349,Denim,Pink,Denim,1380.0,1730.0,20.2,Mid,S004,PH04,apparel,396,3,False,True
+PRD0350,Denim,Mustard,Raw Denim,1500.0,1930.0,22.3,Budget,S002,PH02,apparel,567,4,True,True
+PRD0351,Denim,Brown,Denim,1300.0,1770.0,26.6,Budget,S007,PH03,apparel,299,4,True,True
+PRD0352,Denim,Olive Green,Stretch Denim,1540.0,2040.0,24.5,Premium,S007,PH04,apparel,114,4,True,True
+PRD0353,Denim,Yellow,Raw Denim,900.0,1710.0,47.4,Mid,S004,PH02,apparel,318,5,True,True
+PRD0354,Denim,Mustard,Denim,1980.0,3170.0,37.5,Budget,S010,PH02,apparel,702,1,True,True
+PRD0355,Denim,Pink,Stretch Denim,1370.0,2220.0,38.3,Budget,S010,PH02,apparel,583,4,True,False
+PRD0356,Denim,Orange,Stretch Denim,1850.0,3260.0,43.3,Budget,S008,PH03,apparel,729,4,False,True
+PRD0357,Denim,White,Raw Denim,1540.0,2750.0,44.0,Budget,S003,PH05,apparel,469,3,True,True
+PRD0358,Denim,Red,Raw Denim,1580.0,2240.0,29.5,Mid,S004,PH02,apparel,644,6,True,True
+PRD0359,Denim,White,Stretch Denim,1630.0,3250.0,49.8,Mid,S008,PH04,apparel,567,2,True,True
+PRD0360,Denim,Olive Green,Stretch Denim,1580.0,2100.0,24.8,Mid,S007,PH04,apparel,213,1,True,True
+PRD0361,Denim,Maroon,Denim,1660.0,2980.0,44.3,Budget,S007,PH03,apparel,200,3,False,True
+PRD0362,Denim,Orange,Denim,1930.0,3030.0,36.3,Mid,S008,PH04,apparel,85,5,True,True
+PRD0363,Denim,Mustard,Stretch Denim,1480.0,2770.0,46.6,Budget,S003,PH02,apparel,622,2,False,True
+PRD0364,Denim,Orange,Raw Denim,1680.0,2220.0,24.3,Budget,S001,PH03,apparel,367,1,True,True
+PRD0365,Denim,Grey,Stretch Denim,1360.0,2330.0,41.6,Mid,S001,PH05,apparel,676,5,True,False
+PRD0366,Denim,Red,Denim,1980.0,3850.0,48.6,Premium,S007,PH02,apparel,384,2,True,False
+PRD0367,Denim,Olive Green,Raw Denim,1130.0,1560.0,27.6,Mid,S004,PH01,apparel,99,3,True,True
+PRD0368,Denim,Navy Blue,Raw Denim,2120.0,3500.0,39.4,Budget,S006,PH03,apparel,195,4,True,True
+PRD0369,Denim,Navy Blue,Denim,1380.0,1850.0,25.4,Budget,S006,PH03,apparel,412,4,True,True
+PRD0370,Denim,Yellow,Stretch Denim,830.0,1240.0,33.1,Premium,S005,PH05,apparel,69,3,True,False
+PRD0371,Footwear,Navy Blue,Mesh,1560.0,2090.0,25.4,Mid,S009,PH05,footwear,98,5,False,True
+PRD0372,Footwear,Olive Green,Canvas,1160.0,2300.0,49.6,Mid,S003,PH03,footwear,683,1,False,True
+PRD0373,Footwear,Teal,Leather,1920.0,3210.0,40.2,Mid,S004,PH05,footwear,14,3,False,True
+PRD0374,Footwear,Beige,Synthetic,1170.0,1530.0,23.5,Budget,S002,PH01,footwear,511,4,True,True
+PRD0375,Footwear,Grey,Canvas,1280.0,2290.0,44.1,Mid,S010,PH04,footwear,337,4,False,True
+PRD0376,Footwear,Pink,Synthetic,560.0,770.0,27.3,Mid,S005,PH01,footwear,340,4,False,True
+PRD0377,Footwear,White,Mesh,1270.0,2410.0,47.3,Mid,S004,PH05,footwear,534,4,True,True
+PRD0378,Footwear,White,Synthetic,290.0,570.0,49.1,Mid,S001,PH02,footwear,129,3,True,True
+PRD0379,Footwear,Mustard,Canvas,710.0,990.0,28.3,Mid,S003,PH02,footwear,181,3,True,True
+PRD0380,Footwear,Mustard,Synthetic,1880.0,3690.0,49.1,Mid,S008,PH01,footwear,369,4,True,True
+PRD0381,Footwear,Pink,Leather,1890.0,2300.0,17.8,Mid,S003,PH04,footwear,391,5,False,True
+PRD0382,Footwear,Black,Canvas,1710.0,2400.0,28.7,Budget,S009,PH02,footwear,475,4,True,True
+PRD0383,Footwear,Black,Canvas,1020.0,1350.0,24.4,Premium,S008,PH02,footwear,195,4,False,True
+PRD0384,Footwear,Grey,Leather,1480.0,2360.0,37.3,Premium,S006,PH04,footwear,657,4,True,False
+PRD0385,Footwear,Pink,Canvas,1500.0,2030.0,26.1,Mid,S010,PH02,footwear,447,4,True,False
+PRD0386,Footwear,Grey,Leather,920.0,1790.0,48.6,Mid,S001,PH04,footwear,253,6,True,True
+PRD0387,Footwear,Red,Synthetic,2250.0,3790.0,40.6,Mid,S003,PH03,footwear,698,4,False,True
+PRD0388,Footwear,Red,Leather,1940.0,3330.0,41.7,Mid,S002,PH01,footwear,394,4,True,True
+PRD0389,Footwear,Yellow,Mesh,1390.0,2440.0,43.0,Mid,S007,PH03,footwear,513,4,False,False
+PRD0390,Footwear,Brown,Canvas,1510.0,2580.0,41.5,Budget,S002,PH01,footwear,353,5,False,True
+PRD0391,Footwear,Mustard,Mesh,1600.0,2960.0,45.9,Mid,S001,PH02,footwear,2,4,True,True
+PRD0392,Footwear,Black,Synthetic,480.0,650.0,26.2,Mid,S003,PH03,footwear,138,4,True,True
+PRD0393,Footwear,White,Synthetic,1380.0,1720.0,19.8,Mid,S003,PH02,footwear,188,3,False,True
+PRD0394,Footwear,Orange,Leather,1160.0,2200.0,47.3,Budget,S010,PH01,footwear,171,4,True,True
+PRD0395,Footwear,Beige,Canvas,1000.0,1590.0,37.1,Mid,S004,PH04,footwear,104,5,True,True
+PRD0396,Footwear,Red,Canvas,1360.0,2200.0,38.2,Budget,S002,PH02,footwear,8,6,True,True
+PRD0397,Footwear,Pink,Synthetic,2400.0,4190.0,42.7,Budget,S006,PH03,footwear,352,6,True,False
+PRD0398,Footwear,Red,Mesh,1820.0,3360.0,45.8,Budget,S006,PH03,footwear,4,5,False,True
+PRD0399,Footwear,Beige,Synthetic,1210.0,1720.0,29.7,Mid,S002,PH05,footwear,717,4,True,True
+PRD0400,Footwear,Maroon,Canvas,1790.0,3090.0,42.1,Budget,S009,PH04,footwear,4,1,True,False
+PRD0401,Footwear,Purple,Leather,2200.0,3050.0,27.9,Premium,S006,PH04,footwear,497,3,False,True
+PRD0402,Footwear,Maroon,Leather,1960.0,2810.0,30.2,Budget,S002,PH04,footwear,200,2,False,True
+PRD0403,Footwear,Orange,Mesh,1530.0,2040.0,25.0,Budget,S009,PH04,footwear,457,5,True,False
+PRD0404,Footwear,Purple,Canvas,1180.0,1830.0,35.5,Budget,S002,PH01,footwear,30,6,False,True
+PRD0405,Footwear,Mustard,Mesh,1850.0,3200.0,42.2,Premium,S008,PH01,footwear,548,2,True,True
+PRD0406,Footwear,Brown,Mesh,1700.0,2130.0,20.2,Premium,S010,PH05,footwear,352,5,False,True
+PRD0407,Footwear,Pink,Leather,1950.0,2740.0,28.8,Budget,S004,PH02,footwear,298,3,True,True
+PRD0408,Footwear,Navy Blue,Leather,1820.0,2370.0,23.2,Budget,S010,PH03,footwear,321,3,True,False
+PRD0409,Footwear,Pink,Synthetic,2020.0,3670.0,45.0,Budget,S007,PH03,footwear,696,4,True,False
+PRD0410,Footwear,Pink,Canvas,1230.0,2310.0,46.8,Mid,S001,PH05,footwear,324,5,True,True
+PRD0411,Footwear,Beige,Canvas,2160.0,3880.0,44.3,Budget,S005,PH02,footwear,720,3,False,True
+PRD0412,Footwear,Yellow,Mesh,1600.0,2730.0,41.4,Budget,S010,PH04,footwear,221,2,False,True
+PRD0413,Footwear,Grey,Synthetic,2540.0,4470.0,43.2,Budget,S004,PH02,footwear,54,5,False,False
+PRD0414,Footwear,Yellow,Mesh,1160.0,1900.0,38.9,Budget,S003,PH01,footwear,346,6,False,True
+PRD0415,Footwear,Teal,Mesh,2370.0,4160.0,43.0,Mid,S005,PH03,footwear,200,2,True,True
+PRD0416,Footwear,Yellow,Mesh,1600.0,2510.0,36.3,Budget,S001,PH03,footwear,168,5,True,True
+PRD0417,Footwear,White,Synthetic,1170.0,1740.0,32.8,Mid,S004,PH01,footwear,590,4,False,True
+PRD0418,Footwear,Black,Leather,1260.0,1870.0,32.6,Budget,S001,PH01,footwear,486,2,True,True
+PRD0419,Footwear,Pink,Mesh,1340.0,1870.0,28.3,Budget,S003,PH04,footwear,122,3,True,True
+PRD0420,Footwear,Grey,Mesh,1710.0,3120.0,45.2,Budget,S007,PH01,footwear,666,4,True,True
+PRD0421,Footwear,Maroon,Mesh,1760.0,2140.0,17.8,Mid,S009,PH02,footwear,587,3,False,False
+PRD0422,Footwear,Black,Synthetic,1210.0,2420.0,50.0,Premium,S007,PH04,footwear,720,2,True,True
+PRD0423,Footwear,Purple,Mesh,1490.0,2270.0,34.4,Mid,S009,PH02,footwear,718,2,False,True
+PRD0424,Footwear,Yellow,Synthetic,2570.0,5070.0,49.3,Budget,S002,PH02,footwear,121,1,True,True
+PRD0425,Footwear,Red,Canvas,2360.0,3220.0,26.7,Premium,S003,PH05,footwear,166,5,True,True
+PRD0426,Sportswear,Teal,Polyester,1250.0,2470.0,49.4,Premium,S005,PH03,apparel,176,3,True,True
+PRD0427,Sportswear,Brown,Spandex,1110.0,1730.0,35.8,Budget,S005,PH05,apparel,591,4,False,True
+PRD0428,Sportswear,Teal,Nylon,1140.0,2000.0,43.0,Premium,S009,PH02,apparel,679,1,True,True
+PRD0429,Sportswear,White,Nylon,1310.0,2150.0,39.1,Mid,S003,PH05,apparel,606,5,True,True
+PRD0430,Sportswear,Mustard,Mesh,740.0,1120.0,33.9,Budget,S007,PH02,apparel,86,6,True,False
+PRD0431,Sportswear,Orange,Nylon,1010.0,1790.0,43.6,Premium,S005,PH02,apparel,578,4,True,True
+PRD0432,Sportswear,Pink,Polyester,520.0,1030.0,49.5,Mid,S007,PH01,apparel,254,4,True,True
+PRD0433,Sportswear,Olive Green,Nylon,1240.0,2390.0,48.1,Premium,S002,PH03,apparel,280,3,True,True
+PRD0434,Sportswear,White,Spandex,1330.0,2430.0,45.3,Budget,S007,PH01,apparel,127,4,False,True
+PRD0435,Sportswear,Olive Green,Polyester,930.0,1530.0,39.2,Budget,S010,PH03,apparel,623,3,False,True
+PRD0436,Sportswear,Olive Green,Nylon,1650.0,2760.0,40.2,Mid,S009,PH05,apparel,413,3,True,True
+PRD0437,Sportswear,Orange,Spandex,670.0,1010.0,33.7,Mid,S003,PH02,apparel,274,5,True,True
+PRD0438,Sportswear,Grey,Spandex,590.0,920.0,35.9,Premium,S008,PH02,apparel,363,3,True,True
+PRD0439,Sportswear,Brown,Mesh,1180.0,2020.0,41.6,Mid,S004,PH03,apparel,90,5,False,False
+PRD0440,Sportswear,Navy Blue,Spandex,1470.0,1960.0,25.0,Premium,S004,PH01,apparel,59,4,True,True
+PRD0441,Sportswear,Pink,Polyester,1690.0,2680.0,36.9,Premium,S009,PH02,apparel,528,4,True,True
+PRD0442,Sportswear,Grey,Polyester,940.0,1660.0,43.4,Mid,S001,PH04,apparel,354,4,False,True
+PRD0443,Sportswear,Brown,Spandex,1480.0,1980.0,25.3,Budget,S009,PH02,apparel,376,6,True,True
+PRD0444,Sportswear,Olive Green,Polyester,1090.0,2110.0,48.3,Budget,S002,PH03,apparel,256,3,True,True
+PRD0445,Sportswear,Red,Polyester,1040.0,1430.0,27.3,Mid,S010,PH04,apparel,313,6,False,False
+PRD0446,Sportswear,Red,Polyester,1410.0,2390.0,41.0,Budget,S006,PH01,apparel,337,1,False,True
+PRD0447,Sportswear,Olive Green,Nylon,1330.0,2050.0,35.1,Budget,S001,PH01,apparel,203,4,False,True
+PRD0448,Sportswear,Purple,Mesh,550.0,870.0,36.8,Budget,S005,PH02,apparel,384,5,True,True
+PRD0449,Sportswear,Maroon,Nylon,1620.0,2130.0,23.9,Budget,S008,PH02,apparel,445,2,True,True
+PRD0450,Sportswear,Pink,Spandex,1580.0,2100.0,24.8,Mid,S006,PH01,apparel,204,2,True,False
+PRD0451,Sportswear,Orange,Mesh,880.0,1580.0,44.3,Mid,S003,PH03,apparel,410,2,False,True
+PRD0452,Sportswear,Black,Spandex,1240.0,1980.0,37.4,Budget,S003,PH03,apparel,701,4,True,True
+PRD0453,Sportswear,Maroon,Nylon,1270.0,2020.0,37.1,Budget,S005,PH03,apparel,440,5,True,True
+PRD0454,Sportswear,Navy Blue,Polyester,1190.0,2060.0,42.2,Budget,S005,PH02,apparel,440,5,True,True
+PRD0455,Sportswear,Yellow,Spandex,910.0,1260.0,27.8,Mid,S010,PH02,apparel,136,6,False,True
+PRD0456,Sportswear,Beige,Spandex,860.0,1630.0,47.2,Budget,S004,PH01,apparel,390,5,False,True
+PRD0457,Sportswear,Pink,Polyester,1090.0,1750.0,37.7,Budget,S008,PH01,apparel,660,3,True,True
+PRD0458,Sportswear,Pink,Polyester,1510.0,2890.0,47.8,Budget,S004,PH03,apparel,187,5,True,True
+PRD0459,Sportswear,Mustard,Spandex,1290.0,1990.0,35.2,Mid,S010,PH01,apparel,259,3,True,False
+PRD0460,Sportswear,Orange,Spandex,970.0,1420.0,31.7,Mid,S009,PH02,apparel,371,3,True,True
+PRD0461,Sportswear,Navy Blue,Nylon,1370.0,2330.0,41.2,Budget,S002,PH02,apparel,617,3,True,True
+PRD0462,Sportswear,Teal,Nylon,199.0,290.0,31.4,Budget,S010,PH03,apparel,486,4,True,False
+PRD0463,Sportswear,Pink,Spandex,1500.0,2870.0,47.7,Premium,S009,PH03,apparel,574,4,False,False
+PRD0464,Sportswear,Navy Blue,Nylon,490.0,790.0,38.0,Budget,S008,PH04,apparel,516,4,True,True
+PRD0465,Sportswear,Red,Mesh,970.0,1780.0,45.5,Mid,S010,PH01,apparel,711,4,True,True
+PRD0466,Sportswear,Navy Blue,Mesh,710.0,1280.0,44.5,Budget,S003,PH04,apparel,394,4,True,True
+PRD0467,Sportswear,Black,Mesh,650.0,1090.0,40.4,Budget,S010,PH02,apparel,10,4,False,False
+PRD0468,Sportswear,Yellow,Nylon,1510.0,2670.0,43.4,Budget,S004,PH03,apparel,566,1,True,True
+PRD0469,Sportswear,Black,Nylon,940.0,1330.0,29.3,Budget,S005,PH02,apparel,53,6,True,True
+PRD0470,Sportswear,Orange,Spandex,1220.0,2410.0,49.4,Mid,S006,PH05,apparel,333,5,True,True
+PRD0471,Winter Wear,Olive Green,Acrylic,2170.0,4030.0,46.2,Mid,S001,PH01,apparel,225,3,False,True
+PRD0472,Winter Wear,Yellow,Acrylic,2530.0,4500.0,43.8,Mid,S010,PH01,apparel,705,5,True,True
+PRD0473,Winter Wear,Yellow,Cotton Blend,2250.0,3280.0,31.4,Mid,S008,PH02,apparel,209,3,True,True
+PRD0474,Winter Wear,Olive Green,Fleece,1300.0,1660.0,21.7,Mid,S003,PH04,apparel,186,3,True,True
+PRD0475,Winter Wear,Orange,Fleece,2900.0,4200.0,31.0,Budget,S005,PH01,apparel,182,2,True,True
+PRD0476,Winter Wear,Brown,Wool,1850.0,3290.0,43.8,Budget,S007,PH01,apparel,141,4,True,True
+PRD0477,Winter Wear,Yellow,Wool,1110.0,1450.0,23.4,Mid,S001,PH01,apparel,86,5,True,True
+PRD0478,Winter Wear,Teal,Cotton Blend,1900.0,2590.0,26.6,Mid,S006,PH01,apparel,492,5,True,True
+PRD0479,Winter Wear,White,Wool,3250.0,5700.0,43.0,Budget,S001,PH05,apparel,643,5,True,True
+PRD0480,Winter Wear,Teal,Cotton Blend,2800.0,3360.0,16.7,Budget,S007,PH02,apparel,230,4,True,True
+PRD0481,Winter Wear,Brown,Acrylic,1960.0,3120.0,37.2,Budget,S007,PH01,apparel,113,4,True,True
+PRD0482,Winter Wear,Brown,Acrylic,1960.0,3300.0,40.6,Budget,S002,PH01,apparel,183,4,True,True
+PRD0483,Winter Wear,Orange,Acrylic,1970.0,3650.0,46.0,Premium,S005,PH05,apparel,357,6,True,False
+PRD0484,Winter Wear,Purple,Fleece,3650.0,6900.0,47.1,Mid,S002,PH01,apparel,153,3,True,True
+PRD0485,Winter Wear,Purple,Acrylic,2470.0,3190.0,22.6,Budget,S008,PH01,apparel,438,2,True,False
+PRD0486,Winter Wear,Purple,Cotton Blend,2500.0,3640.0,31.3,Budget,S007,PH03,apparel,435,4,True,True
+PRD0487,Winter Wear,Orange,Cotton Blend,2920.0,4480.0,34.8,Budget,S004,PH04,apparel,510,4,False,True
+PRD0488,Winter Wear,Beige,Fleece,2370.0,3940.0,39.8,Budget,S007,PH05,apparel,711,5,True,True
+PRD0489,Winter Wear,Yellow,Wool,2020.0,3330.0,39.3,Mid,S001,PH03,apparel,137,6,True,False
+PRD0490,Winter Wear,Purple,Cotton Blend,2060.0,3230.0,36.2,Budget,S003,PH03,apparel,565,3,False,False
+PRD0491,Winter Wear,Black,Cotton Blend,2150.0,3230.0,33.4,Mid,S002,PH02,apparel,27,4,False,True
+PRD0492,Winter Wear,Navy Blue,Fleece,2170.0,4120.0,47.3,Mid,S008,PH05,apparel,31,2,True,True
+PRD0493,Winter Wear,Yellow,Acrylic,2710.0,4910.0,44.8,Mid,S007,PH02,apparel,482,4,False,True
+PRD0494,Winter Wear,Orange,Wool,2240.0,2890.0,22.5,Budget,S001,PH03,apparel,62,4,True,False
+PRD0495,Winter Wear,Pink,Acrylic,2710.0,4450.0,39.1,Budget,S007,PH04,apparel,265,5,True,False
+PRD0496,Winter Wear,Navy Blue,Cotton Blend,2140.0,4240.0,49.5,Budget,S009,PH04,apparel,129,4,True,True
+PRD0497,Winter Wear,Grey,Acrylic,2260.0,4230.0,46.6,Budget,S009,PH05,apparel,710,5,True,True
+PRD0498,Winter Wear,Red,Acrylic,800.0,1080.0,25.9,Budget,S006,PH04,apparel,112,4,False,True
+PRD0499,Winter Wear,Mustard,Acrylic,2840.0,3650.0,22.2,Premium,S003,PH05,apparel,217,3,True,True
+PRD0500,Winter Wear,White,Cotton Blend,2440.0,4830.0,49.5,Premium,S005,PH01,apparel,579,1,True,True
+PRD0501,Winter Wear,Red,Cotton Blend,2900.0,5700.0,49.1,Mid,S006,PH03,apparel,513,5,False,True
+PRD0502,Winter Wear,Navy Blue,Fleece,199.0,380.0,47.6,Mid,S006,PH04,apparel,516,1,False,True
+PRD0503,Winter Wear,Yellow,Wool,3660.0,4860.0,24.7,Budget,S001,PH03,apparel,699,6,True,True
+PRD0504,Winter Wear,Orange,Acrylic,2100.0,4190.0,49.9,Budget,S003,PH02,apparel,514,4,True,True
+PRD0505,Winter Wear,Beige,Fleece,2980.0,5700.0,47.7,Premium,S007,PH01,apparel,700,6,True,True
+PRD0506,Winter Wear,Beige,Acrylic,1470.0,2710.0,45.8,Mid,S008,PH01,apparel,147,4,False,True
+PRD0507,Winter Wear,Navy Blue,Fleece,2630.0,4110.0,36.0,Budget,S008,PH01,apparel,174,2,True,False
+PRD0508,Winter Wear,Navy Blue,Cotton Blend,1460.0,2050.0,28.8,Budget,S003,PH04,apparel,485,5,True,False
+PRD0509,Winter Wear,Beige,Fleece,1760.0,2620.0,32.8,Mid,S008,PH01,apparel,294,4,True,True
+PRD0510,Winter Wear,Olive Green,Wool,3540.0,6180.0,42.7,Mid,S006,PH01,apparel,519,4,True,True
+PRD0511,Kids Wear,White,Hosiery,570.0,750.0,24.0,Budget,S009,PH01,apparel,108,4,False,True
+PRD0512,Kids Wear,Yellow,Polyester,630.0,930.0,32.3,Budget,S008,PH01,apparel,480,2,True,True
+PRD0513,Kids Wear,Brown,Fleece,730.0,990.0,26.3,Mid,S007,PH04,apparel,337,6,True,True
+PRD0514,Kids Wear,Maroon,Polyester,670.0,1050.0,36.2,Mid,S002,PH03,apparel,559,2,True,True
+PRD0515,Kids Wear,Beige,Polyester,620.0,1210.0,48.8,Budget,S007,PH01,apparel,371,3,True,True
+PRD0516,Kids Wear,Purple,Cotton,650.0,910.0,28.6,Premium,S007,PH03,apparel,181,3,True,True
+PRD0517,Kids Wear,Maroon,Cotton,960.0,1320.0,27.3,Budget,S007,PH05,apparel,266,2,False,True
+PRD0518,Kids Wear,Purple,Hosiery,590.0,800.0,26.2,Premium,S005,PH02,apparel,430,6,True,True
+PRD0519,Kids Wear,Beige,Hosiery,630.0,1040.0,39.4,Premium,S007,PH01,apparel,612,3,False,True
+PRD0520,Kids Wear,Grey,Polyester,760.0,1000.0,24.0,Premium,S006,PH01,apparel,470,5,True,False
+PRD0521,Kids Wear,Pink,Hosiery,770.0,1370.0,43.8,Mid,S005,PH05,apparel,462,4,True,False
+PRD0522,Kids Wear,Red,Polyester,780.0,1200.0,35.0,Budget,S004,PH02,apparel,560,3,True,True
+PRD0523,Kids Wear,Orange,Fleece,700.0,1050.0,33.3,Mid,S010,PH01,apparel,373,4,False,True
+PRD0524,Kids Wear,Orange,Polyester,430.0,660.0,34.8,Budget,S008,PH04,apparel,361,4,False,True
+PRD0525,Kids Wear,Black,Polyester,850.0,1270.0,33.1,Mid,S008,PH04,apparel,567,4,False,True
+PRD0526,Kids Wear,Pink,Cotton,430.0,840.0,48.8,Premium,S005,PH05,apparel,102,2,True,False
+PRD0527,Kids Wear,Navy Blue,Cotton,650.0,1260.0,48.4,Budget,S008,PH05,apparel,103,5,False,True
+PRD0528,Kids Wear,Purple,Cotton,490.0,740.0,33.8,Mid,S008,PH05,apparel,201,4,False,False
+PRD0529,Kids Wear,Brown,Fleece,590.0,1150.0,48.7,Mid,S007,PH01,apparel,230,5,True,True
+PRD0530,Kids Wear,Purple,Cotton,650.0,780.0,16.7,Mid,S007,PH02,apparel,425,3,True,True
+PRD0531,Kids Wear,Yellow,Hosiery,650.0,950.0,31.6,Mid,S010,PH03,apparel,586,4,True,False
+PRD0532,Kids Wear,Pink,Hosiery,660.0,1020.0,35.3,Budget,S001,PH05,apparel,652,4,True,True
+PRD0533,Kids Wear,White,Polyester,840.0,1350.0,37.8,Budget,S002,PH02,apparel,647,5,True,True
+PRD0534,Kids Wear,Teal,Cotton,670.0,910.0,26.4,Budget,S003,PH03,apparel,96,4,True,True
+PRD0535,Kids Wear,Grey,Hosiery,560.0,930.0,39.8,Mid,S009,PH01,apparel,26,6,True,True
+PRD0536,Kids Wear,Black,Polyester,740.0,1060.0,30.2,Budget,S004,PH02,apparel,549,5,True,True
+PRD0537,Kids Wear,Brown,Cotton,780.0,1330.0,41.4,Budget,S003,PH01,apparel,594,4,True,False
+PRD0538,Kids Wear,Mustard,Hosiery,420.0,540.0,22.2,Budget,S005,PH02,apparel,507,4,True,True
+PRD0539,Kids Wear,Navy Blue,Fleece,690.0,940.0,26.6,Budget,S008,PH01,apparel,430,4,True,True
+PRD0540,Kids Wear,Mustard,Cotton,710.0,1230.0,42.3,Budget,S001,PH02,apparel,647,2,True,True
+PRD0541,Kids Wear,Beige,Cotton,560.0,670.0,16.4,Budget,S010,PH05,apparel,535,3,True,True
+PRD0542,Kids Wear,Teal,Cotton,810.0,1530.0,47.1,Mid,S003,PH02,apparel,118,3,True,False
+PRD0543,Kids Wear,Black,Fleece,580.0,920.0,37.0,Mid,S005,PH03,apparel,95,4,False,True
+PRD0544,Kids Wear,Pink,Fleece,620.0,830.0,25.3,Mid,S004,PH03,apparel,704,6,True,True
+PRD0545,Kids Wear,Beige,Polyester,570.0,1050.0,45.7,Mid,S005,PH02,apparel,500,4,False,True
+PRD0546,Innerwear,Beige,Modal,350.0,530.0,34.0,Mid,S002,PH05,na,205,5,False,True
+PRD0547,Innerwear,Brown,Spandex,240.0,340.0,29.4,Budget,S001,PH05,na,420,6,True,True
+PRD0548,Innerwear,Navy Blue,Cotton,210.0,320.0,34.4,Budget,S003,PH03,na,191,3,True,True
+PRD0549,Innerwear,Olive Green,Cotton,510.0,740.0,31.1,Premium,S002,PH01,na,12,4,False,True
+PRD0550,Innerwear,Teal,Cotton,270.0,390.0,30.8,Premium,S002,PH04,na,218,4,False,True
+PRD0551,Innerwear,Purple,Modal,250.0,480.0,47.9,Budget,S002,PH05,na,432,3,True,True
+PRD0552,Innerwear,Purple,Cotton,199.0,250.0,20.4,Mid,S008,PH04,na,282,4,True,True
+PRD0553,Innerwear,White,Spandex,290.0,410.0,29.3,Budget,S010,PH01,na,660,6,False,True
+PRD0554,Innerwear,Yellow,Spandex,220.0,420.0,47.6,Mid,S007,PH01,na,541,1,True,True
+PRD0555,Innerwear,Pink,Spandex,510.0,740.0,31.1,Budget,S005,PH03,na,355,5,True,True
+PRD0556,Innerwear,Mustard,Spandex,450.0,850.0,47.1,Mid,S008,PH04,na,125,2,True,True
+PRD0557,Innerwear,Black,Cotton,280.0,530.0,47.2,Budget,S002,PH03,na,447,3,False,True
+PRD0558,Innerwear,Brown,Cotton,580.0,1130.0,48.7,Budget,S009,PH01,na,54,2,False,True
+PRD0559,Innerwear,Olive Green,Spandex,450.0,640.0,29.7,Premium,S010,PH04,na,175,4,True,False
+PRD0560,Innerwear,Purple,Spandex,320.0,550.0,41.8,Mid,S010,PH04,na,685,3,True,True
+PRD0561,Innerwear,Mustard,Spandex,199.0,270.0,26.3,Premium,S006,PH04,na,271,2,True,True
+PRD0562,Innerwear,Orange,Cotton,580.0,730.0,20.5,Budget,S004,PH01,na,507,5,True,True
+PRD0563,Innerwear,Maroon,Spandex,210.0,290.0,27.6,Budget,S002,PH03,na,605,5,False,True
+PRD0564,Innerwear,Maroon,Modal,199.0,260.0,23.5,Mid,S003,PH05,na,134,4,True,True
+PRD0565,Innerwear,White,Modal,450.0,560.0,19.6,Budget,S007,PH02,na,434,6,True,True
+PRD0566,Innerwear,Maroon,Cotton,590.0,820.0,28.0,Budget,S002,PH01,na,472,4,True,True
+PRD0567,Innerwear,Navy Blue,Spandex,490.0,730.0,32.9,Mid,S009,PH01,na,218,4,True,True
+PRD0568,Innerwear,Olive Green,Cotton,410.0,700.0,41.4,Mid,S002,PH01,na,433,4,True,True
+PRD0569,Innerwear,Maroon,Cotton,410.0,530.0,22.6,Budget,S009,PH04,na,52,3,True,True
+PRD0570,Innerwear,Mustard,Spandex,440.0,720.0,38.9,Budget,S004,PH01,na,283,5,True,True
+PRD0571,Innerwear,White,Modal,430.0,590.0,27.1,Budget,S005,PH04,na,209,5,True,True
+PRD0572,Innerwear,Black,Spandex,380.0,600.0,36.7,Budget,S009,PH05,na,313,3,True,False
+PRD0573,Innerwear,Black,Modal,360.0,470.0,23.4,Budget,S006,PH04,na,14,3,True,True
+PRD0574,Innerwear,Navy Blue,Modal,340.0,570.0,40.4,Budget,S003,PH01,na,486,5,True,True
+PRD0575,Innerwear,Red,Cotton,270.0,500.0,46.0,Mid,S010,PH03,na,538,5,True,True
+PRD0576,Accessories,Olive Green,Synthetic,390.0,700.0,44.3,Mid,S008,PH04,na,559,3,False,True
+PRD0577,Accessories,Mustard,Metal,199.0,360.0,44.7,Budget,S006,PH05,na,611,5,False,True
+PRD0578,Accessories,Pink,Synthetic,430.0,640.0,32.8,Budget,S004,PH02,na,32,4,False,True
+PRD0579,Accessories,Pink,Synthetic,250.0,480.0,47.9,Budget,S002,PH03,na,696,6,False,True
+PRD0580,Accessories,Brown,Metal,230.0,350.0,34.3,Mid,S006,PH03,na,428,3,True,False
+PRD0581,Accessories,Olive Green,Metal,490.0,760.0,35.5,Mid,S010,PH01,na,466,3,False,True
+PRD0582,Accessories,Orange,Fabric,730.0,1270.0,42.5,Mid,S003,PH04,na,536,3,True,False
+PRD0583,Accessories,Red,Synthetic,630.0,870.0,27.6,Mid,S008,PH01,na,608,3,False,True
+PRD0584,Accessories,Red,Fabric,199.0,260.0,23.5,Budget,S001,PH03,na,291,6,False,True
+PRD0585,Accessories,Grey,Leather,250.0,420.0,40.5,Mid,S004,PH04,na,83,4,True,True
+PRD0586,Accessories,Orange,Metal,640.0,970.0,34.0,Mid,S007,PH04,na,101,4,True,False
+PRD0587,Accessories,Brown,Synthetic,250.0,330.0,24.2,Budget,S006,PH05,na,205,4,True,True
+PRD0588,Accessories,Beige,Synthetic,410.0,550.0,25.5,Mid,S008,PH05,na,448,5,False,True
+PRD0589,Accessories,Olive Green,Synthetic,560.0,860.0,34.9,Premium,S008,PH03,na,431,1,False,False
+PRD0590,Accessories,Pink,Metal,260.0,440.0,40.9,Mid,S002,PH02,na,310,2,False,True
+PRD0591,Accessories,Mustard,Synthetic,470.0,610.0,23.0,Budget,S001,PH04,na,687,5,True,True
+PRD0592,Accessories,Orange,Metal,199.0,330.0,39.7,Mid,S002,PH03,na,298,5,True,True
+PRD0593,Accessories,Teal,Synthetic,330.0,530.0,37.7,Mid,S001,PH02,na,576,2,False,True
+PRD0594,Accessories,Black,Fabric,510.0,910.0,44.0,Mid,S005,PH03,na,7,2,True,True
+PRD0595,Accessories,Navy Blue,Synthetic,199.0,280.0,28.9,Budget,S009,PH01,na,107,4,False,True
+PRD0596,Accessories,Maroon,Synthetic,540.0,1010.0,46.5,Mid,S003,PH02,na,560,5,False,True
+PRD0597,Accessories,Orange,Fabric,450.0,590.0,23.7,Mid,S001,PH02,na,674,4,True,True
+PRD0598,Accessories,Beige,Leather,560.0,970.0,42.3,Budget,S008,PH03,na,401,4,False,True
+PRD0599,Accessories,Mustard,Leather,490.0,810.0,39.5,Mid,S008,PH01,na,12,4,False,True
+PRD0600,Accessories,Red,Fabric,720.0,1130.0,36.3,Mid,S006,PH02,na,470,4,False,True
