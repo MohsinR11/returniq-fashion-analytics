@@ -1,7 +1,7 @@
-# ReturnIQ - Fashion Return Intelligence System
+# 👗 ReturnIQ - Fashion Return Intelligence System
 ### End-to-End Data Analytics Project | Indian Fashion & Apparel Retail
 
-![Dashboard Preview](docs/dashboard_preview.png)
+![Dashboard Preview](https://github.com/MohsinR11/returniq-fashion-analytics/blob/main/Dashboard/Visuals/Page%201%20Executive%20Summary.png)
 
 ---
 
